@@ -1,30 +1,33 @@
-# TheMegaHostRoles
+# UranusAddon
 
 ## <p align="center"><a href="https://github.com/BVpuropera/TheMegaHostRoles/releases/"><img src="https://badgen.net/github/release/BVpuropera/TheMegaHostRoles"></a></p>
 
 ## この Mod について
 
-この Mod は非公式のものであり、この Mod の開発に関して Among Us の開発元である"Innersloth"およびTown Of Hostは一切関与していません。<br>
-この Mod の問題などに関して公式やTOH、別フォークのTOHに問い合わせないでください。<br>
+この Mod は非公式のものであり、この Mod の開発に関して Among Us の開発元である"Innersloth"およびTown Of Host、TheMegaHostRolesは一切関与していません。<br>
+この Mod の問題などに関して公式やTOH、TheMegaHostRolesに問い合わせないでください。<br>
 
 ## リリース
 
-AmongUsバージョン : **18.0.0~**
+AmongUsバージョン : **19.0.0**
 
-**最新版は[こちら](https://github.com/BVpuropera/TheMegaHostRoles/releases/latest)**
+**最新版は[こちら]([https://github.com/UNSAddon/UranusAddon/releases/latest)**
 
-過去バージョンは[こちら](https://github.com/BVpuropera/TheMegaHostRoles/releases)
+過去バージョンは[こちら](https://github.com/UNSAddon/UranusAddon/releases)
 
 ## 特徴
 
-この Mod はホストのクライアントに導入するだけで動作し、他のクライアントの Mod の導入/未導入及び端末の種類に関係なく動作します。<br>
-また、カスタムサーバーを利用した Mod と違い、URL やファイル編集などによるサーバー追加も不要なため、ホスト以外のプレイヤーは TheMegaHostRoles を導入したホストの部屋に参加するだけで追加役職を楽しむことができます。<br>
+TheMegaHostRolesのAddonです。
+
+ホストが導入すると全員追加役職を楽しめます。
+
+追加役職はすべてユニークです。
 
 しかし、以下の制限が発生することにご注意ください。<br>
 
-- ホストが途中抜けをするなどの要因でホストが変更された場合、追加役職に関する処理が正常に動作しない可能性がある。
+- MODクライアント側もAddonを入れる必要がある。（バニラは不要）
 
-- バグが発生することがある（バグを見つけたらDiscordの「バグ報告」でバグを報告してください。）
+- バグが発生することがある（バグを見つけたらGithubの「Issue」でバグを報告してください。）
 
 なお、ホスト以外のプレイヤーがこの Mod を導入した状態でプレイすると、以下のような変更が行われます。<br>
 
@@ -34,17 +37,4 @@ AmongUsバージョン : **18.0.0~**
 - その他
 
 ## アナウンス
-- シェリフ、アーソニスト、ジャッカル、ローグ等の役職がドア閉めを行えますが、システムで制限することができないため使わないようお願いします。
-- 暗転対策関係で追放画面で死人がチャットをすると見えますが、バグではありません。
-- 暗転対策関係でタスクフェイズ移行から0.5秒だけ死人が蘇生しますが、バグではありません。
-- タスクフェイズ移行時キルフラッシュが起きますがバグではありません。※次アップデートでキルフラッシュを無効にできる設定追加予定
-- シェリフ、アーソニスト、ジャッカル、ペスト医師、ローグ、技術者等のいずれかが有効な場合、バニラの「追放を確認」オプションが正常に動作しません。この問題は修正される予定です。
-- 参加人数が9人程度を上回った場合に特定の人が切断される問題の対策として、試験的に対策機能のオプションを追加しています。 <B>切断者が発生する場合のみONにしてください。</b>
-- ログ出力するフォルダを変更しました。保存先を確認するにはTOHの設定画面からログフォルダを開くを選択してください。
-- 正常に終了した場合、ログフォルダに自動保存されるようになりました。
-
-## 役職の移植、参考、システムの移植を行わせてもらったMOD
-
-TownOfHost: フォークさせていただきました。
-
-TownOfHost-K: ジャッカルのサイドキックやニュースのパッチを移植しました。
+[TheMegaHostRolesのアナウンスを確認してください。](https://wikiwiki.jp/tmhr/)
