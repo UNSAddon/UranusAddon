@@ -1,10 +1,7 @@
 # UranusAddon
+## この Addon について
 
-## <p align="center"><a href="https://github.com/BVpuropera/TheMegaHostRoles/releases/"><img src="https://badgen.net/github/release/BVpuropera/TheMegaHostRoles"></a></p>
-
-## この Mod について
-
-この Addon は非公式のものであり、この Mod の開発に関して Among Us の開発元である"Innersloth"およびTown Of Host、TheMegaHostRolesは一切関与していません。<br>
+この Addon は非公式のものであり、この Addon の開発に関して Among Us の開発元である"Innersloth"およびTown Of Host、TheMegaHostRolesは一切関与していません。<br>
 この Mod の問題などに関して公式やTOH、TheMegaHostRolesに問い合わせないでください。<br>
 
 ## リリース
